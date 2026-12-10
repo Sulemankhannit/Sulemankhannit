@@ -6,7 +6,7 @@ I build **backend systems**, **developer tools**, and **applied AI pipelines**.
 - 🔭 **Currently building:** Backend APIs with FastAPI/PostgreSQL, Chrome extensions, and AI automation tools
 - 🧠 **Core Stack:** `Python` · `C++` · `FastAPI` · `PostgreSQL` · `SQLModel` · `Docker` · `Git`
 - ⚡ **Problem Solving:** 580+ DSA problems solved across LeetCode & GeeksforGeeks
-- 📫 **Reach me:** [LeetCode](YOUR_LEETCODE_URL) · [Codolio](YOUR_CODOLIO_URL) · [Email](mailto:sulemankhanlovesspace@gmail.com)
+- 📫 **Reach me:** [LeetCode](https://leetcode.com/u/suleman_haiderium/) · [Codolio](https://codolio.com/profile/Suleman) · [Email](mailto:sulemankhanlovesspace@gmail.com)
 
 #### Featured Work
 | Project | What it does | Stack |
