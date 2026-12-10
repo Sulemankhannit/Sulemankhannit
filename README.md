@@ -13,6 +13,6 @@ I build **backend systems**, **developer tools**, and **applied AI pipelines**.
 | :--- | :--- | :--- |
 | **[KaamKaaj](https://github.com/Sulemankhannit/kaamkaaj)** ([Web](https://github.com/Sulemankhannit/Kaamkaaj-web)) | AI-powered gamified task accountability backend & PWA | FastAPI, Next.js, PostgreSQL, Gemini |
 | **[HLAD Library API](https://github.com/Sulemankhannit/hlad-library-api)** | Peer-to-peer book lending microservice with JWT auth & SMTP alerts | FastAPI, SQLModel, PostgreSQL |
-| **[Exam Sense Core](https://github.com/Sulemankhannit/exam-sense-core)** | RAG engine over 14,900+ JEE PYQs for concept retrieval | ChromaDB, Gemini API, Python |
+| **[Exam Sense Core](https://github.com/Sulemankhannit/exam-sense-core)** | Intuition-first Socratic RAG tutor for physics & math over 3Blue1Brown lessons | ChromaDB, Gemini API, Streamlit |
 | **[NIT KKR MessMate](https://github.com/Sulemankhannit/nit-kkr-mess)** | Full-stack mess management with QR attendance & automated PDF billing | Node.js, Express, MongoDB |
 | **[Driver Drowsiness IoT](https://github.com/Sulemankhannit/driver-drowsiness-detection-iot)** | Real-time fatigue detection on Raspberry Pi 4 with live alerts | OpenCV, dlib, Python |
